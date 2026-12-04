@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+.player-card {
+  width: min(280px, 100%);
+  overflow: hidden;
+  border-radius: 16px;
+  background: #22935d;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.players-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.player-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgb(0 0 0 / 18%);
+}
+
+.player-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  height: auto;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.player-card h2 {
+  margin: 16px 16px 8px;
+  color: #ffffff;
+}
+
+.player-card p {
+  margin: 8px 16px;
+  color: #ffffff;
+}
+
+.player-card p:last-child {
+  margin-bottom: 18px;
+}
